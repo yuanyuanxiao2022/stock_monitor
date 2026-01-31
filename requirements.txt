@@ -1,0 +1,6 @@
+requests
+pandas
+schedule
+akshare
+tushare
+python-dotenv

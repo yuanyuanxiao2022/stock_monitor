@@ -1,0 +1,3 @@
+Analyze the recent performance of stocks in the pool.
+Focus on those that have hit a weekly low.
+Suggest buy/sell actions based on technical indicators.
